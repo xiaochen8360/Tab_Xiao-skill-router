@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Tab_Xiao Skill Router desk scene</title>
+  <desc id="desc">A small black character routes user requests through a physical switchboard of local skills.</desc>
+  <rect width="1600" height="900" fill="#fff"/>
+  <ellipse cx="810" cy="665" rx="520" ry="72" fill="#f7f7f7"/>
+  <rect x="485" y="310" width="630" height="330" rx="34" fill="#f9fafb" stroke="#1f2937" stroke-width="8"/>
+  <rect x="525" y="358" width="150" height="78" rx="16" fill="#e0f2fe" stroke="#0f172a" stroke-width="5"/>
+  <rect x="725" y="358" width="150" height="78" rx="16" fill="#fef3c7" stroke="#0f172a" stroke-width="5"/>
+  <rect x="925" y="358" width="150" height="78" rx="16" fill="#fce7f3" stroke="#0f172a" stroke-width="5"/>
+  <rect x="525" y="485" width="150" height="78" rx="16" fill="#dcfce7" stroke="#0f172a" stroke-width="5"/>
+  <rect x="725" y="485" width="150" height="78" rx="16" fill="#ede9fe" stroke="#0f172a" stroke-width="5"/>
+  <rect x="925" y="485" width="150" height="78" rx="16" fill="#fee2e2" stroke="#0f172a" stroke-width="5"/>
+  <text x="600" y="406" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" fill="#111827">写作</text>
+  <text x="800" y="406" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" fill="#111827">图像</text>
+  <text x="1000" y="406" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" fill="#111827">视频</text>
+  <text x="600" y="533" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" fill="#111827">项目</text>
+  <text x="800" y="533" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" fill="#111827">系统</text>
+  <text x="1000" y="533" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" fill="#111827">发布</text>
+  <path d="M370 458 C430 438 460 421 522 397" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round"/>
+  <path d="M370 458 C465 495 554 511 724 522" fill="none" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1082 397 C1195 385 1255 336 1318 260" fill="none" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1078 525 C1198 548 1267 610 1335 695" fill="none" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+  <rect x="170" y="370" width="220" height="155" rx="20" fill="#fff" stroke="#111827" stroke-width="7"/>
+  <text x="280" y="430" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="29" font-weight="700" fill="#111827">用户需求</text>
+  <text x="280" y="476" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="24" fill="#374151">我只说目标</text>
+  <text x="280" y="735" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="28" fill="#111827">不用记 119 个技能名</text>
+  <rect x="1212" y="190" width="235" height="120" rx="18" fill="#fff7ed" stroke="#111827" stroke-width="7"/>
+  <text x="1329" y="255" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#111827">技能组合</text>
+  <rect x="1210" y="645" width="245" height="116" rx="18" fill="#eff6ff" stroke="#111827" stroke-width="7"/>
+  <text x="1332" y="711" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#111827">执行可视化</text>
+  <circle cx="458" cy="642" r="48" fill="#111827"/>
+  <rect x="426" y="690" width="64" height="98" rx="31" fill="#111827"/>
+  <path d="M428 704 C360 690 329 632 333 573" fill="none" stroke="#111827" stroke-width="19" stroke-linecap="round"/>
+  <path d="M489 709 C555 683 594 628 602 563" fill="none" stroke="#111827" stroke-width="19" stroke-linecap="round"/>
+  <path d="M442 786 L402 842" stroke="#111827" stroke-width="18" stroke-linecap="round"/>
+  <path d="M478 786 L528 842" stroke="#111827" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="609" cy="559" r="13" fill="#ef4444"/>
+  <circle cx="533" cy="362" r="11" fill="#22c55e"/>
+  <circle cx="1050" cy="560" r="11" fill="#3b82f6"/>
+  <circle cx="731" cy="356" r="9" fill="#f59e0b"/>
+  <text x="800" y="150" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="62" font-weight="800" fill="#111827">Tab_Xiao Skill Router</text>
+  <text x="800" y="210" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="31" fill="#4b5563">把模糊需求接到正确技能组合上</text>
+</svg>

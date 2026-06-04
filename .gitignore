@@ -1,0 +1,6 @@
+registry/*.json
+logs/*.jsonl
+*.skill
+.DS_Store
+__pycache__/
+*.pyc

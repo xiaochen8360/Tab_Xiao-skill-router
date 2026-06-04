@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 780" role="img" aria-labelledby="title desc">
+  <title id="title">Tab_Xiao Skill Router workflow line</title>
+  <desc id="desc">A long-scroll small black character story showing the router workflow from request to skill evolution.</desc>
+  <rect width="2100" height="780" fill="#fbfaf7"/>
+  <path d="M150 470 C330 300 485 580 650 405 C810 235 990 492 1158 350 C1324 210 1458 553 1625 430 C1775 320 1888 380 1970 250" fill="none" stroke="#151515" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Arial, 'PingFang SC', sans-serif" fill="#111827">
+    <g transform="translate(120 355)">
+      <rect x="0" y="0" width="215" height="116" rx="18" fill="#fff" stroke="#111827" stroke-width="6"/>
+      <text x="108" y="48" text-anchor="middle" font-size="28" font-weight="700">需求进来</text>
+      <text x="108" y="86" text-anchor="middle" font-size="22">一句话就够</text>
+      <circle cx="245" cy="85" r="28" fill="#111827"/>
+      <rect x="226" y="113" width="38" height="62" rx="18" fill="#111827"/>
+    </g>
+    <g transform="translate(470 488)">
+      <circle cx="74" cy="-48" r="30" fill="#111827"/>
+      <rect x="52" y="-18" width="44" height="70" rx="22" fill="#111827"/>
+      <rect x="120" y="-105" width="260" height="140" rx="20" fill="#eef2ff" stroke="#111827" stroke-width="6"/>
+      <text x="250" y="-52" text-anchor="middle" font-size="28" font-weight="700">扫描技能库</text>
+      <text x="250" y="-14" text-anchor="middle" font-size="22">registry.json</text>
+      <path d="M96 -10 C128 -44 148 -54 181 -55" stroke="#111827" stroke-width="14" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(805 265)">
+      <rect x="0" y="0" width="300" height="150" rx="22" fill="#ecfeff" stroke="#111827" stroke-width="6"/>
+      <text x="150" y="58" text-anchor="middle" font-size="28" font-weight="700">路由判断</text>
+      <text x="150" y="98" text-anchor="middle" font-size="22">候选排序 + bundle</text>
+      <circle cx="-45" cy="118" r="28" fill="#111827"/>
+      <rect x="-64" y="146" width="38" height="62" rx="18" fill="#111827"/>
+    </g>
+    <g transform="translate(1188 455)">
+      <rect x="0" y="0" width="310" height="142" rx="20" fill="#fef3c7" stroke="#111827" stroke-width="6"/>
+      <text x="155" y="54" text-anchor="middle" font-size="28" font-weight="700">组合技能</text>
+      <text x="155" y="92" text-anchor="middle" font-size="22">多技能按阶段排队</text>
+      <circle cx="-42" cy="-4" r="30" fill="#111827"/>
+      <rect x="-64" y="26" width="44" height="70" rx="22" fill="#111827"/>
+      <circle cx="283" cy="-28" r="10" fill="#ef4444"/>
+      <circle cx="302" cy="-7" r="10" fill="#22c55e"/>
+      <circle cx="318" cy="17" r="10" fill="#3b82f6"/>
+    </g>
+    <g transform="translate(1570 300)">
+      <rect x="0" y="0" width="300" height="146" rx="20" fill="#fce7f3" stroke="#111827" stroke-width="6"/>
+      <text x="150" y="55" text-anchor="middle" font-size="28" font-weight="700">执行透明</text>
+      <text x="150" y="94" text-anchor="middle" font-size="22">每步说明做了什么</text>
+      <circle cx="-50" cy="130" r="30" fill="#111827"/>
+      <rect x="-72" y="158" width="44" height="68" rx="22" fill="#111827"/>
+    </g>
+    <g transform="translate(1845 142)">
+      <rect x="0" y="0" width="220" height="124" rx="20" fill="#dcfce7" stroke="#111827" stroke-width="6"/>
+      <text x="110" y="50" text-anchor="middle" font-size="28" font-weight="700">记录进化</text>
+      <text x="110" y="86" text-anchor="middle" font-size="21">usage.jsonl</text>
+      <circle cx="-45" cy="100" r="29" fill="#111827"/>
+      <rect x="-66" y="128" width="42" height="66" rx="21" fill="#111827"/>
+    </g>
+  </g>
+  <circle cx="615" cy="410" r="10" fill="#60a5fa"/>
+  <circle cx="1065" cy="415" r="10" fill="#f59e0b"/>
+  <circle cx="1500" cy="446" r="10" fill="#22c55e"/>
+  <text x="1050" y="705" text-anchor="middle" font-family="Arial, 'PingFang SC', sans-serif" font-size="34" fill="#374151">从“我不知道用哪个 skill”到“系统知道下一步”</text>
+</svg>
